@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@theme { --font-sans: Sora, system-ui, sans-serif; --color-red: #ff2035; --color-card: #141414; --color-muted: #a1a1aa; }
+body { background:radial-gradient(70rem 30rem at 50% -8rem,#ff203526,transparent) #000 no-repeat; color:#fff; font-family:var(--font-sans) }
+.card { background:var(--color-card); border:1px solid #ffffff14; border-radius:1.5rem; padding:1.25rem }
+.chip { border:1px solid #2b2b30; border-radius:99px; padding:.6rem 1rem; font-size:.875rem; transition:.2s }
+.on { border-color:var(--color-red); box-shadow:0 0 12px #ff203540; background:#ff20351f }
+button,a { cursor:pointer } button:active { transform:scale(.97) }
+input[type=range] { width:100%; accent-color:var(--color-red) }
+.pop { animation:pop .3s ease-out } @keyframes pop { from { opacity:0; transform:scale(.96) } }
+@media (prefers-reduced-motion:reduce) { * { animation:none!important; transition:none!important } }
+.chip:hover,article.card:hover { border-color:#ff203580 }
+.link { color:#a1a1aa; transition:color .2s } .link:hover { color:#fff }
